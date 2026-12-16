@@ -1,26 +1,32 @@
-
 <div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=thisisnotahuman&theme=dark&hide_border=true" /> </div>
 <div align="center"> <img src="https://metrics.lecoq.io/thisisnotahuman?template=classic&config.timezone=Asia%2FShanghai"> </div>
 
 <br />
 
-<div align="center"> 
-  
+<div align="center">
+
+I'm currently working on end-to-end driving policy learning at Bosch, and I am a Research Assistant at the Agentic Learning AI Lab at NYU. <br />
+[thisisnotahuman.github.io](https://thisisnotahuman.github.io)
+
+<br />
+
 💪 Learning
 
+End-to-end Driving Policy <br />
 Continual Learning <br />
-Contrastive Learning <br />
-MultiModal Large Language Models <br />
-Reinforcement Learning <br />
-Spiking Neural Networks <br />
-Generative Models <br />
+Egocentric Video <br />
+Multimodal Agents <br />
 
 📜 Publications
 
-*"[Fully Spiking Neural Network for Legged Robots](https://arxiv.org/abs/2310.05022)"* <br />
-*"[Saliency-Guided Hidden Associative Replay for Continual Learning](https://arxiv.org/abs/2310.04334)"* <br />
-*"[Prompt, Plan, Perform: LLM-based Humanoid Control via Quantized 
-Imitation Learning](https://arxiv.org/abs/2309.11359)"* <br />
+*"[Continual Visual and Verbal Learning Through a Child's Egocentric Input](https://drive.google.com/file/d/1LzVTqP1FEBXMi36XvIyWp4CjYr1R9E78/view?usp=share_link)"* · CVPR 2026 Workshop · NeurIPS 2026 BabyVLM Oral <br />
+*"[Fully Spiking Neural Network for Legged Robots](https://arxiv.org/abs/2310.05022)"* · ICASSP 2025 Oral <br />
+*"[Prompt, Plan, Perform: LLM-based Humanoid Control via Quantized Imitation Learning](https://arxiv.org/abs/2309.11359)"* · ICRA 2024 <br />
+*"[Saliency-Guided Hidden Associative Replay for Continual Learning](https://arxiv.org/abs/2310.04334)"* · NeurIPS 2023 Workshop <br />
+
+🧩 Projects
+
+*[EgoLearn](https://egolearn.org)* <br />
 
 🧰 Tools
 
