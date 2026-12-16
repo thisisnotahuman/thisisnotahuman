@@ -5,9 +5,7 @@
 
 <div align="center">
 
-Interests
-
-I'm currently working on end-to-end driving policy learning at Bosch, and I am a Research Assistant at the Agentic Learning AI Lab at NYU. <br />
+I am interested in how multimodal and embodied agents can build stable, grounded representations from continuous, temporally structured experience. <br />
 [thisisnotahuman.github.io](https://thisisnotahuman.github.io)
 
 <br />
