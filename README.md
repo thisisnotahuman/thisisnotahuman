@@ -5,6 +5,8 @@
 
 <div align="center">
 
+Interests
+
 I'm currently working on end-to-end driving policy learning at Bosch, and I am a Research Assistant at the Agentic Learning AI Lab at NYU. <br />
 [thisisnotahuman.github.io](https://thisisnotahuman.github.io)
 
@@ -12,10 +14,9 @@ I'm currently working on end-to-end driving policy learning at Bosch, and I am a
 
 💪 Learning
 
-End-to-end Driving Policy <br />
 Continual Learning <br />
-Egocentric Video <br />
 Multimodal Agents <br />
+Reinforcement Learning <br />
 
 📜 Publications
 
