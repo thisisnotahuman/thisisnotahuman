@@ -5,7 +5,8 @@
 
 <div align="center">
 
-I am interested in how multimodal and embodied agents can build stable, grounded representations from continuous, temporally structured experience. <br />
+I am interested in how multimodal and embodied agents can build stable, <br />
+grounded representations from continuous, temporally structured experience. <br />
 [thisisnotahuman.github.io](https://thisisnotahuman.github.io)
 
 <br />
